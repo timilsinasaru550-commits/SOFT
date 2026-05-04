@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GU Assist - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">GU Assist</div>
+    <ul>
+        
+      <li><a href="#" onclick="showSection('home')"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#" onclick="showSection('about')"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="#" onclick="showSection('contact')"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </nav>
+
+<div id="home" class="section active">
+  <h2>Our Programs</h2>
+  <div class="programs">
+    <div class="program-card" onclick="showSemesters('BBA')">
+      <i class="fas fa-chart-line"></i>
+      <h3>BBA</h3>
+      <p>Business Administration</p>
+    </div>
+    
+    
+    <div class="program-card" onclick="showSemesters('BIT')">
+      <i class="fas fa-database"></i>
+      <h3>BIT</h3>
+      <p>Information Technology</p>
+    </div>
+    <div class="program-card" onclick="showSemesters('BPHARM')">
+      <i class="fas fa-pills"></i>
+      <h3>BPHARM</h3>
+      <p>Pharmacy</p>
+    </div>
+    <div class="program-card" onclick="showSemesters('BBS')">
+      <i class="fas fa-briefcase"></i>
+      <h3>BBS</h3>
+      <p>Business Studies</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div id="semester-section" class="section">
+  <h2 id="selected-program-title"></h2>
+  <div class="semesters">
+    
+    <div class="semester-card" onclick="goToSemester()">Semester 1</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 2</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 3</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 4</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 5</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 6</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 7</div>
+    <div class="semester-card" onclick="goToSemester()">Semester 8</div>
+
+
+    
+  </div>
+  <button onclick="backToPrograms()" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Programs</button>
+</div>
+
+  <div id="about" class="section">
+    <h2>About GU Assist</h2>
+    <p>GU Assist is your digital companion for academic resources, program details, and university info and it is a platform designed for students of various programs. It offers quick access to syllabuses, old question papers, and sample project proposals to help students succeed academically.</p>
+  </p>
+  </div>
+
+  <div id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: support@guassist.edu.np</p>
+    <p>Phone: +977-123456789</p>
+  </div>
+  <script defer src="script.js"></script>
+
+  <footer class="footer">
+  <div class="footer-content">
+    <p>&copy; 2025 GU Assist. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
